@@ -1,8 +1,8 @@
 Welcome to the lokey wiki!
 
-# Discourse Proposal
+# lokey Proposal
 
-[Discourse Heroku]() (this link is waiting to become real)
+[lokey Heroku]() (this link is waiting to become real)
 
 + Home
 + [MVP List](MVP-List)
